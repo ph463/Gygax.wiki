@@ -13,7 +13,7 @@
 * "C:\Program Files\PCL 1.7.2\3rdParty\FLANN\bin;"
 * "C:\Program Files\PCL 1.7.2\3rdParty\VTK\bin;"
 
-### Use cmake for setting up PCL properly
+### Use cmake for setting up PCL
 * Source code: [Gygax Project]/PclWrapper/PclWrapper
 * Binaries: [Gygax Project]/PclWrapper
 * Clear cmake cache
