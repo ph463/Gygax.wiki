@@ -22,3 +22,5 @@
 
 ### Copy ifc engine files to debug folder
 
+
+### Make sure all packages are downloaded using the Visual Studio Nuget Package Manager
