@@ -1,1 +1,3 @@
 Gygax is a research plattform to simultaneously access BIM, image, video, and/or point cloud data, as well as to load them in memory, visualize them and process them simultaneously. It should provide powerful processing libraries that contain basic tools needed for sensing, information retrieval, and knowledge discovery from infrastructure data.
+
+[[https://github.com/ph463/Gygax/blob/master/Documentation/Images/Screenshot Main.png|alt=Main Screenshot]]
