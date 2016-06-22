@@ -26,3 +26,6 @@
 
 
 ### Make sure all packages are downloaded using the Visual Studio Nuget Package Manager
+
+### The PCL wrapper has to be built before the Gygax Visu can be started.
+* In the solution expolrer, right-click on PclWrapper->Build
