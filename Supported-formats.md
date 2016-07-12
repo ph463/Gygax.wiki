@@ -1,3 +1,10 @@
+# Supported Data Structures
+* Images
+* Videos
+* Pointclouds
+* Building Information Models (BIM)
+* Camera Positions (planar and spherical)
+
 # Supported File Types
 
 ## Images
