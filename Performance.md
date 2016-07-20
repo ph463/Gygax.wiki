@@ -1,0 +1,1 @@
+Gygax is supposed to read and process different datasources live and in parallel. Hence, importance was placed on a lean multithreading design.
