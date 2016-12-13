@@ -1,1 +1,0 @@
-For pointcloud processing the PCL library is added to the project. As this is written in C++ and no propper wrapper exists, a very lean wrapper helps converting pointclouds between C# and C++ back and forth. Pcl and Potree folder structures can be read.
