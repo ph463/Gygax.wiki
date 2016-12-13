@@ -1,1 +1,0 @@
-Reconstucted pointclouds and camera positions can be read and visualized in the nviewmatch-format which is used by VisualSFM.
