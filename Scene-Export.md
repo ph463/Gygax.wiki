@@ -1,1 +1,0 @@
-Laserscanner positions exported from scene can be read and visualized. The positions can be exported using Scene to a txt-file.
