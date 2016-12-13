@@ -1,1 +1,0 @@
-Ifc files can be loaded and visualized. The used library is the ifcengine.dll from RDF (http://rdf.bg/ifc-engine-dll.php?page=products). It is also capable of retrieving additional model informations and manipulating the model.
