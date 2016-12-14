@@ -1,6 +1,6 @@
 ## EmguCV / OpenCV
 
-![](https://upload.wikimedia.org/wikipedia/commons/5/53/OpenCV_Logo_with_text.png)
+![](https://upload.wikimedia.org/wikipedia/commons/5/53/OpenCV_Logo_with_text.png|100x150px)
 
 OpenCV (Open Source Computer Vision) is a library of programming functions mainly aimed at real-time computer vision. Originally developed by Intel's research center in Nizhny Novgorod (Russia), it was later supported by Willow Garage and is now maintained by Itseez. The library is cross-platform and free for use under the open-source BSD license.
 
