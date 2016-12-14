@@ -1,4 +1,4 @@
-## EmguCV / OpenCV [source](https://en.wikipedia.org/wiki/OpenCV)
+## EmguCV / OpenCV
 
 OpenCV (Open Source Computer Vision) is a library of programming functions mainly aimed at real-time computer vision. Originally developed by Intel's research center in Nizhny Novgorod (Russia), it was later supported by Willow Garage and is now maintained by Itseez. The library is cross-platform and free for use under the open-source BSD license.
 
@@ -16,3 +16,11 @@ OpenCV (Open Source Computer Vision) is a library of programming functions mainl
 *     Structure from motion (SFM)
 *     Motion tracking
 *     Augmented reality
+
+[wikipedia](https://en.wikipedia.org/wiki/OpenCV)
+
+## Point Cloud Library (PCL)
+
+PCL is a standalone, large scale, open project for 2D/3D image and point cloud processing. The library contains algorithms for feature estimation, surface reconstruction, registration, model fitting, and segmentation.
+
+[wikipedia](https://en.wikipedia.org/wiki/Point_Cloud_Library)
