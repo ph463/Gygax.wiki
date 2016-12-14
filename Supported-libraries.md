@@ -21,6 +21,20 @@ OpenCV (Open Source Computer Vision) is a library of programming functions mainl
 
 [wikipedia](https://en.wikipedia.org/wiki/OpenCV)
 
+## <img src="http://rdf.bg/img/logo.png" width="70"> Ifc Engine Dll
+
+IFC Engine DLL is a STEP Toolbox with ability to generate 3D geometry for popular versions of the IFC schema. The component is able to load, edit and create Step Physical Files (as well as the XML notation) and their schema's via its own object database. This includes all currently available IFC versions. For IFC 2x3 files and also for IFC 4 the geometry is generated.
+
+Some of the specific reasons for companies to buy the IFC Engine DLL:
+
+*     Speed and Scalability
+*     Multiplatform: Windows, Linux and OSX are support in 32 bit and 64 bit
+*     The embedded Geometry Kernel
+*     Reliability and Support
+*     Price and availability of Source Code
+
+
+
 ## <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Pcl_%28PointClouds_library%29_logo_with_text.png" width="70"> Point Cloud Library (PCL)
 
 
