@@ -22,7 +22,7 @@ OpenCV (Open Source Computer Vision) is a library of programming functions mainl
 [wikipedia](https://en.wikipedia.org/wiki/OpenCV)
 
 ## Point Cloud Library (PCL)
-![](https://en.wikipedia.org/wiki/Point_Cloud_Library#/media/File:Pcl_(PointClouds_library)_logo_with_text.png)
+![](https://upload.wikimedia.org/wikipedia/commons/4/4a/Pcl_%28PointClouds_library%29_logo_with_text.png)
 
 PCL is a standalone, large scale, open project for 2D/3D image and point cloud processing. The library contains algorithms for feature estimation, surface reconstruction, registration, model fitting, and segmentation.
 
