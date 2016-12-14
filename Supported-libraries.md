@@ -41,3 +41,7 @@ Some of the specific reasons for companies to buy the IFC Engine DLL:
 PCL is a standalone, large scale, open project for 2D/3D image and point cloud processing. The library contains algorithms for feature estimation, surface reconstruction, registration, model fitting, and segmentation.
 
 [wikipedia](https://en.wikipedia.org/wiki/Point_Cloud_Library)
+
+## Helix Toolkit / SharpDX
+
+Helix Toolkit is a collection of 3D components for .NET. It contains one WPF component that creates a similar scene graph for DirectX (based on SharpDX).
