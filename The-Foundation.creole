@@ -1,0 +1,11 @@
+#Install & Build Gygax
+**Follow the 'Getting Started instructions to install and build everything: https://github.com/ph463/Gygax/wiki/1.-Getting-started.
+**Browse the supported data structures and libraries here: https://github.com/ph463/Gygax/wiki/2.-Data-structures and here: https://github.com/ph463/Gygax/wiki/3.-Supported-libraries. You can search the documentation of the supported libraries to get tips on syntax, usage, etc.
+#Classes
+**Build a class with both public and private attributes
+**Write a program that instantiates the class and makes use of its functions and public attributes
+#Execution
+**Build a user input form
+**Add a menu item within the Gygax GUI, linked to a routine that:
+***Makes use of the built form to receive user input
+***Runs a process and displays the results in Gygax
