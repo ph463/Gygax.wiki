@@ -1,11 +1,11 @@
 * Installation
-** [[1. Getting started]]
-** [[FAQ: Installation]]
-** [[Typical Exceptions Performance Issues]]
+** [[Getting started]]
+** [[Typical problems]]
 * CIT Skills
 ** [[The Foundation]]
 ** [[Point Clouds]]
 ** [[Images]]
+** [[Advanced level]]
 * General Information
 ** [[2. Data structures]]
 ** [[3. Supported libraries]]
