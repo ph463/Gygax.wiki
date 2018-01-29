@@ -1,2 +1,2 @@
-[[Home]]
-[[CIT Skills]]
+*[[Home]]
+*[[CIT Skills]]
