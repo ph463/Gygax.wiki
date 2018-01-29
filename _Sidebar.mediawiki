@@ -1,6 +1,7 @@
 * Installation
 ** [[1. Getting started]]
 ** [[FAQ: Installation]]
+** [[Typical Exceptions Performance Issues]]
 * CIT Skills
 ** [[The Foundation]]
 ** [[Point Clouds]]
