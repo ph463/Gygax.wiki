@@ -1,7 +1,12 @@
 * Installation
-** mainpage|mainpage
-** Special:RecentChanges|Recent changes
+** [[1. Getting started]]
+** [[FAQ: Installation]]
 * CIT Skills
 ** [[The Foundation]]
 ** [[Point Clouds]]
 ** [[Images]]
+* General Information
+** [[2. Data structures]]
+** [[3. Supported libraries]]
+** [[4. Performance]]
+** [[5. Programming paradigm]]
