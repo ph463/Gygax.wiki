@@ -3,3 +3,5 @@
 ** Special:RecentChanges|Recent changes
 * CIT Skills
 ** [[The Foundation]]
+** [[Point Clouds]]
+** [[Images]]
