@@ -7,7 +7,7 @@
 ** [[Images]]
 ** [[Advanced level]]
 * General Information
-** [[2. Data structures]]
-** [[3. Supported libraries]]
-** [[4. Performance]]
-** [[5. Programming paradigm]]
+** [[Data structures]]
+** [[Supported libraries]]
+** [[Performance]]
+** [[Programming paradigm]]
