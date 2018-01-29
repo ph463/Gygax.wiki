@@ -1,0 +1,10 @@
+OpenCV classes and functions are available in the c# Gygax platform through EmguCV. To access them, use the cvInvoke class (e.g. cvInvoke.Canny for canny edge detection). The openCV tutorial page (https://docs.opencv.org/master/d9/df8/tutorial_root.html) is a great resource for learning and testing all of OpenCVs functionality, to include simple machine learning algorithms like SVM. The following are just a couple samples: 
+
+#Implement the Canny edge detector in Gygax 
+**Implement the following code for canny edge detection: https://docs.opencv.org/master/da/d5c/tutorial_canny_detector.html  
+#Implement the Harris corner detector in Gygax 
+**Implement the following code: https://docs.opencv.org/master/d4/d7d/tutorial_harris_detector.html  
+#Implement SIFT in Gygax 
+**Implement the following code: https://docs.opencv.org/3.3.0/da/df5/tutorial_py_sift_intro.html  
+#Implement a segmentation routine in Gygax 
+**Implement the following code: https://docs.opencv.org/master/d2/dbd/tutorial_distance_transform.html  
