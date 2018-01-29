@@ -13,7 +13,7 @@
 #Understanding the Gygax coordinate system and how to transform back and forth 
 ***To get a point cloud to display with standard orientation, for each point you need to swap y and z coordinates and add a – sign to the original y component, i.e.:
 
-[[https://github.com/ph463/Gygax/blob/master/Documentation/Images/coordinatesystem.jpg]]
+[[https://github.com/ph463/Gygax/blob/master/Documentation/Images/coordinateSystem.jpg]]
 
 (x, y, z) --> (x, z, -y) 
 
