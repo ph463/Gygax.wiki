@@ -11,3 +11,4 @@
 ** [[Supported libraries]]
 ** [[Performance]]
 ** [[Programming paradigm]]
+** [[How to cite]]
