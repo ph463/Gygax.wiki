@@ -1,6 +1,6 @@
 @misc{Huethwohl2017b,
 
-author = {Huethwohl, Philipp and Armeni, Iro and Fathi, Habib and Brilakis, Ioannis},
+author = {Huethwohl, Philipp and Anagnostopoloulos, Ioannis and Armeni, Iro and Fathi, Habib and Brilakis, Ioannis},
 
 doi = {10.5281/zenodo.583446},
 
