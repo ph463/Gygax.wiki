@@ -40,6 +40,7 @@ Problems encountered!!!
 6.	Took a long time to build the PCL Wrapper.
 7.	After building the PCL wrapper the visual studio has opened to follow the instructions given. However, at the end there was no code on it and didn’t connected with the Gygax. The reason is that at the right-hand corner “Gygax Core” has been selected not the “Gygax Visu”. When cheking the error it was discovered that there is one missing path on the path variables "C:\Program Files\OpenNI\Bin64;"
 8.	The error was corrected and repeated the step.
+9.	If you need to select Gygax Visu instead of Gygax Core you need to write click on solutions wrapper, properties, then you can find which one you need to make bold. So select Gygax Visu instead of Gygax Core.
 
 
 B. Classes
