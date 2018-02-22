@@ -1,6 +1,4 @@
 A.Install & Build Gygax
-
-Install and build Gygax 
 1.	Click on the link https://github.com/ph463/Gygax/wiki
 2.	Create a github account (mfa47) and verify the email provided.
 3.	Go to the CIT Skills, and then to the foundation
