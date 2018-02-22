@@ -1,37 +1,38 @@
-A.Install & Build Gygax
+**A.Install & Build Gygax**
 1.	Click on the link https://github.com/ph463/Gygax/wiki
 2.	Create a github account (mfa47) and verify the email provided.
 3.	Go to the CIT Skills, and then to the foundation
 4.	Follow the instructions under the 1st step “install and build Gygax”
-     a.	Go to the “Getting started” and install PCL 1.7.2 
-     b.	Install EmguCV
-     c.	Install CMake
-     d.	Check the version of Visual Studio on your computer (Visual Studio 2015 with C++ addition)
-     e.	Go the “Checkout Repository” and Download “Gygax Master”
-     f.	Check whether the following folders are included in path variable and add any missing paths (Control panel-system-advanced system settings-system properties-environment variables-path (double click on it)-add libraries)
-"C:\Emgu\emgucv-windows-universal 3.0.0.2157\bin\x64;"
-"C:\Program Files\OpenNI\Bin64;"
-"C:\Program Files\PCL 1.7.2\bin;"
-"C:\Program Files\PCL 1.7.2\3rdParty\FLANN\bin;"
-"C:\Program Files\PCL 1.7.2\3rdParty\VTK\bin;"
-     g.	Open CMake and setting up PCL
-Source code: [Gygax Project]/PclWrapper/PclWrapper
-Binaries: [Gygax Project]/PclWrapper
-Clear cmake cache
-Configure
-Generate
-     h.	Open PCLWrapper solution (File-Open Solution-select PCL Wrapper)
-     i.	Go into the file and select “PCLWrapper.sln”
-     j.	There are three projects under Solution Explorer.
-     k.	Right click on “Solution PCLWrapper “(3Projects)’ and select “Build Solution”
-     l.	Be sure build is done. 
-     m.	Close the visual studio
-     n.	Then re-open Visual Studio, open: File, Open, Project/Solution, Gygax Project, Gygax.sln
-     o.	To see typical problems may be encountered, go to https://github.com/ph463/Gygax/wiki/Typical-problems
-     p.	If any more additions are required when you open Gygax.sln follow the instructions given above webpage. (Download DirectX, Unpack it, and install it under Emgu file)
-     q.	Once you have opened the visual studio and follow step n press start and then the Gygax will open
+5. Go to the “Getting started” and;
+* Install PCL 1.7.2 
+* Install EmguCV
+* Install CMake
+6. Check the version of Visual Studio on your computer (Visual Studio 2015 with C++ addition)
+7. Go the “Checkout Repository” and Download “Gygax Master”
+8.Check whether the following folders are included in path variable and add any missing paths (Control panel-system-advanced system settings-system properties-environment variables-path (double click on it)-add libraries)
+* "C:\Emgu\emgucv-windows-universal 3.0.0.2157\bin\x64;"
+* "C:\Program Files\OpenNI\Bin64;"
+* "C:\Program Files\PCL 1.7.2\bin;"
+* "C:\Program Files\PCL 1.7.2\3rdParty\FLANN\bin;"
+* "C:\Program Files\PCL 1.7.2\3rdParty\VTK\bin;"
+9. Open CMake and setting up PCL
+* Source code: [Gygax Project]/PclWrapper/PclWrapper
+* Binaries: [Gygax Project]/PclWrapper
+* Clear cmake cache
+* Configure
+* Generate
+Open PCLWrapper solution (File-Open Solution-select PCL Wrapper)
+10. Go into the file and select “PCLWrapper.sln”
+11. There are three projects under Solution Explorer.
+12. Right click on “Solution PCLWrapper “(3Projects)’ and select “Build Solution”
+13. Be sure build is done. 
+14. Close the visual studio
+15. Then re-open Visual Studio, open: File, Open, Project/Solution, Gygax Project, Gygax.sln
+16. To see typical problems may be encountered, go to https://github.com/ph463/Gygax/wiki/Typical-problems
+17. If any more additions are required when you open Gygax.sln follow the instructions given above webpage. (Download DirectX, Unpack it, and install it under Emgu file)
+18. Once you have opened the visual studio and follow step n press start and then the Gygax will open
 
-Problems encountered!!!
+_Problems encountered!!!_
 1.	When downloading PCL 1.7.2 there was no way to download the given version hence the latest PCL version which is 1.8.0 was downloaded.
 2.	Installation of EmguCV and CMake could not directly download into the program files, instead downloaded to the “Downloads” folder and then moved to the program files.
 3.	Repository was named as “Gygax Master” and accordingly to match with the paths the name has been changed as “Gygax Project”
@@ -43,7 +44,7 @@ Problems encountered!!!
 9.	If you need to select Gygax Visu instead of Gygax Core you need to write click on solutions wrapper, properties, then you can find which one you need to make bold. So select Gygax Visu instead of Gygax Core.
 
 
-B. Classes
+**B. Classes**
 
 1.	Open Visual Studio, Gygax Project.
 2.	Go to the Solution Explorer-expand Gygax Visuo.
