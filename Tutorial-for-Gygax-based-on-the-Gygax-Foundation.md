@@ -9,7 +9,7 @@
 * Install CMake
 6. Check the version of Visual Studio on your computer (Visual Studio 2015 with C++ addition)
 7. Go the “Checkout Repository” and Download “Gygax Master”
-8.Check whether the following folders are included in path variable and add any missing paths (Control panel-system-advanced system settings-system properties-environment variables-path (double click on it)-add libraries)
+8. Check whether the following folders are included in path variable and add any missing paths (Control panel-system-advanced system settings-system properties-environment variables-path (double click on it)-add libraries)
 * "C:\Emgu\emgucv-windows-universal 3.0.0.2157\bin\x64;"
 * "C:\Program Files\OpenNI\Bin64;"
 * "C:\Program Files\PCL 1.7.2\bin;"
