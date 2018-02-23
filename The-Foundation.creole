@@ -15,4 +15,5 @@
 **
 [[https://github.com/ph463/Gygax/blob/master/Documentation/Images/coordinateSystem.jpg]]
 **
-**For an example of this, check the LoadThread() function in PointCloud.cs within Gygax using the solution explorer. This is what's invoked every time you use the File->Open->*.pcd command in the Gygax GUI menu. 
+**For an example of this, check the LoadThread() function in PointCloud.cs within Gygax using the solution explorer. This is what's invoked every time you use the File->Open->*.pcd command in the Gygax GUI menu.
+**Note that this flipped coordinate system is only necessary when displaying to the Gygax GUI. To avoid confusion in 3D processing, try to write your methods, classes, functions, etc. so that the processing is done in the standard x-y-z coordinate system. You can then write scripts for properly orienting the results when pushed to the Gygax GUI.
