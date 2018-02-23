@@ -12,9 +12,9 @@
 #Implement a program that makes use of key SharpDX & Helix Toolkit features 
 #Understanding the Gygax coordinate system and how to transform back and forth 
 **To get a point cloud to display with standard orientation, for each point you need to swap y and z coordinates and add a – sign to the original y component, i.e.:
-
+**
 [[https://github.com/ph463/Gygax/blob/master/Documentation/Images/coordinateSystem.jpg]]
-
+**
 **(x, y, z) --> (x, z, -y) 
 
 **For an example of this, check the LoadThread() function in PointCloud.cs within Gygax using the solution explorer. This is what's invoked every time you use the File->Open->*.pcd command in the Gygax GUI menu. 
