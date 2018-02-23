@@ -17,4 +17,4 @@
 
 (x, y, z) --> (x, z, -y) 
 
-For an example of this, check the LoadThread() function in PointCloud.cs within Gygax using the solution explorer. This is what's invoked every time you use the File->Open->*.pcd command in the Gygax GUI menu. 
+***For an example of this, check the LoadThread() function in PointCloud.cs within Gygax using the solution explorer. This is what's invoked every time you use the File->Open->*.pcd command in the Gygax GUI menu. 
