@@ -8,7 +8,7 @@
 ### Checkout repository
 ** Link: https://github.com/ph463/Gygax
 
-### Check if these folders are included in path variable (can vary depending on your installation)
+### Check if these folders are included in the Path variable (can vary depending on your installation). **This is a very important step. Make sure they are added as they appear on your computer. Do not delete what is already in the Path variable!**
 * "C:\Emgu\emgucv-windows-universal 3.0.0.2157\bin\x64\;"
 * "C:\Program Files\OpenNI\Bin64;"
 * "C:\Program Files\PCL 1.7.2\bin;"
