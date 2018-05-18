@@ -10,6 +10,8 @@
 ***Makes use of the built form to receive user input
 ***Runs a process and displays the results in Gygax
 #Implement a program that makes use of key SharpDX & Helix Toolkit features 
+**Generate a point cloud of 100 random points in the range of [-1,-1,-1] and [1,1,1]
+**Add a cube surrounding all point clouds
 #Understanding the Gygax coordinate system and how to transform back and forth 
 **The Gygax GUI uses a camera-centered coordinate system (see the right-hand coordinate system in the image below), but most point clouds and 3D models are in the standard coordinate system. To get a 3D object to display with standard orientation in the Gygax GUI, you need to swap the y and z coordinates and add a – sign to the original y component, i.e.(x, y, z) --> (x, z, -y):
 **
