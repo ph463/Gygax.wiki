@@ -1,7 +1,7 @@
 
 ***
 ### Check before installation (all 64 bit)
-* PCL 1.8.1 http://unanancyowen.com/?p=1255&lang=en (all-in-one installer recommended)
+* PCL 1.8.1 http://unanancyowen.com/?p=1255&lang=en (for beginners: all-in-one installer recommended)
 * EmguCV (> Version 3) https://sourceforge.net/projects/emgucv/
 * CMake https://cmake.org/
 
